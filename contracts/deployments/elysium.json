@@ -1,0 +1,11 @@
+{
+  "chainId": 99901,
+  "deployBlock": 16239425,
+  "owner": "0x50a5554504358301CDb134b14DC88645Df6a059A",
+  "treasury": "0x50a5554504358301CDb134b14DC88645Df6a059A",
+  "ContestFeeVault": "0xD4DB914511386f6f5c87ba0a582AF7C94D37416F",
+  "Contest": "0x1F5BE0402eF2B1Bc9D8D54f3E6f79470149D25F2",
+  "createFeeBps": 200,
+  "buyFeeBps": 30,
+  "creatorShareBps": 5000
+}

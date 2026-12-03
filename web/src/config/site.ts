@@ -11,13 +11,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    contest: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    contest: "0x1F5BE0402eF2B1Bc9D8D54f3E6f79470149D25F2" as `0x${string}` | "",
+    feeVault: "0xD4DB914511386f6f5c87ba0a582AF7C94D37416F" as `0x${string}` | "",
     /** The $WIN token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Contest was deployed at. */
-  deployBlock: 0,
+  deployBlock: 16239425,
 
   /** ElyNames on Elysium, for showing names next to wallets. */
   elyNames: {
