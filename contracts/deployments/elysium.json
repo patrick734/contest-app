@@ -7,5 +7,6 @@
   "Contest": "0x1F5BE0402eF2B1Bc9D8D54f3E6f79470149D25F2",
   "createFeeBps": 200,
   "buyFeeBps": 30,
-  "creatorShareBps": 5000
+  "creatorShareBps": 5000,
+  "token": "0x1c046e3e1484C02fb444BfEBA1836c4bccA5FBaf"
 }
