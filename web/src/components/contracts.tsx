@@ -19,7 +19,7 @@ export function Contracts() {
     "Contests pay 2% of the prize and buys 0.3% (never more than 5% and 1%): half to the coin's creator, the rest to the fee vault. The team can change only the fees and that split.",
   ];
   return (
-    <Section id="contracts" index="05" title="Contracts & guarantees">
+    <Section id="contracts" index="04" title="Contracts & guarantees">
       <div className="grid gap-5 lg:grid-cols-2">
         <ul className="space-y-2 text-[13.5px] leading-relaxed text-soft">
           {rules.map((r) => (
